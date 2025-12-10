@@ -6,22 +6,24 @@ On top of the original L1-based training objective, this project incorporates LP
 The repository includes the full project report, modified training code, and comparison results.
 
 ## Repository Structure
+
 DL_SuperResolution/
 │
 ├── Essay & Presentation/
-│ └── Project report (PDF) and presentation slides
+│   └── Project report (PDF) and presentation slides
 │
 ├── Project/
-│ └── Modified SR implementation based on the authors’ official code
-│ (L1 loss + LPIPS loss, configuration files, scripts)
+│   └── Modified SR implementation based on the authors’ official code
+│       (L1 loss + LPIPS loss, configuration files, scripts)
 │
 ├── Result/
-│ ├── Screenshots used in the report
-│ ├── Original results (L1)
-│ └── Improved results (L1 + LPIPS)
+│   ├── Screenshots used in the report
+│   ├── Original results (L1)
+│   └── Improved results (L1 + LPIPS)
 │
 ├── .gitignore
 └── README.md
+
 
 ---
 
@@ -76,7 +78,9 @@ Each row in the following table provides links to the original image and its two
 | BSDS100  | B100_16077 | <img src="Result/Figure/B100_16077_Origin.png" width="160"> | <img src="Result/Figure/B100_16077_L1.png" width="160"> | <img src="Result/Figure/B100_16077_L1+LPIPS.png" width="160"> |
 
 A scatter plot is used to analyze perceptual quality across the entire validation set:
-<img src="Result/Figure/Train.png" width="160">
+
+<img src="Result/Figure/Train.png" width="1080">
+
 This plot visualizes:
 
 - L1-only Model: baseline training

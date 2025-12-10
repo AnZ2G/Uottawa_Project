@@ -7,14 +7,18 @@ The repository includes the full report, MATLAB project files, and an additional
 ## Repository Structure
 Machine_Vision_Color_Detection/
 │
-├── Essay/         # Full project report for the bottle-cap sorting system (PDF)
+├── Essay/
+│   └── Full project report for the bottle-cap sorting system (PDF)
 │
-├── Project/       # MATLAB implementation: image processing pipeline, detection algorithm, .dat output generator
+├── Project/
+│   └── MATLAB implementation: image processing pipeline, detection algorithm, .dat output generator
 │
-├── Seminar/       # Team research project on Lane Detection (slides, report)
+├── Seminar/
+│   └── Team research project on Lane Detection (slides, report)
 │
 ├── .gitignore
 └── README.md
+
 
 
 ## Overview
@@ -95,12 +99,18 @@ Generates a .dat file containing:
 This file satisfies the robotic controller’s specification and serves as the final deliverable of the “black box” solution.
 
 ## Result Demonstration
-Process Flowchart
-<img src="Project/Figure/flow.png" width="260">
-Original Image Example
-<img src="Project/Figure/im2.jpg" width="260">
-Processed Result
-<img src="Project/Figure/processed_im2.png" width="260">
+
+Process Flowchart：
+
+<img src="Project/Figure/flow.png" width="1080">
+
+Original Image Example：
+
+<img src="Project/Figure/im2.jpg" width="1080">
+
+Processed Result：
+
+<img src="Project/Figure/processed_im2.png" width="1080">
 
 ## Additional Content: Lane Detection Seminar
 The Seminar/ directory contains your team project on Lane Detection, including:

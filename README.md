@@ -5,17 +5,12 @@ This repository includes work in deep learning super-resolution, semiconductor p
 
 ## Repository Structure
 
-Uottawa_Project/
-│
-├── DL_SuperResolution/          # Deep-learning image super-resolution project
-│
-├── FlipChip_Thermal/            # Flip-chip packaging thermal analysis (ANSYS)
-│
-├── MachineVision_Color/         # Multi-color object detection & position extraction
-│
-├── MSP430_LowPower_Analysis/    # Power consumption analysis of MSP430 MCU
-│
-└── README.md
+| Folder                      | Description                                        |
+| --------------------------- | -------------------------------------------------- |
+| `DL_SuperResolution/`       | Deep-learning image super-resolution               |
+| `FlipChip_Thermal/`         | Flip-chip packaging thermal analysis (ANSYS)       |
+| `MachineVision_Color/`      | Multi-color object detection & position extraction |
+| `MSP430_LowPower_Analysis/` | Power consumption analysis of MSP430 MCU           |
 
 
 ---
