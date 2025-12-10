@@ -1,0 +1,98 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+system1 = GetSystem(Name="SYS 2")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+model1.Edit()
+model1.Exit()
+system2 = GetSystem(Name="Geom")
+geometry1 = system2.GetContainer(ComponentName="Geometry")
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1.Update(AllDependencies=True)
+Save(Overwrite=True)
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+Save(Overwrite=True)
+system3 = GetSystem(Name="ENGD")
+engineeringData1 = system3.GetContainer(ComponentName="Engineering Data")
+engineeringData1.Import(
+    Source="E:/Completed Projects/MR/IRIS-P Project/3-After DA/Socket loading/Qual lid/lid adhesive.xml",
+    Company="ANSYS",
+    ProviderName="Disk")
+material1 = engineeringData1.GetMaterial(Name="LOCTITE ABLESTIK 8175")
+material1.Delete()
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+Save(Overwrite=True)
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+Save(Overwrite=True)
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+Save(Overwrite=True)
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+matl1 = engineeringData1.CreateMaterial(Name="TC-501 TIM")
+matlProp1 = matl1.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp2 = matl1.CreateProperty(
+    Name="Elasticity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp2.SetVariableProperty(
+    VariableName="Young's Modulus",
+    Property="Unit",
+    Value="GPa")
+matlProp2.SetData(
+    Index=-1,
+    Variables=["Young's Modulus"],
+    Values=[["1 [GPa]"]])
+matlProp2.SetData(
+    Variables=["Poisson's Ratio"],
+    Values=[["0.3"]])
+matlProp1.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["4 [W m^-1 C^-1]"]])
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 C^-1]"]])
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+Save(Overwrite=True)

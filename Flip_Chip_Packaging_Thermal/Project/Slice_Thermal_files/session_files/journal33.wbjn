@@ -1,0 +1,64 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+system1 = GetSystem(Name="SYS 2")
+engineeringData1 = system1.GetContainer(ComponentName="Engineering Data")
+material1 = engineeringData1.GetMaterial(Name="Silicon die")
+matlProp1 = material1.GetProperty(Name="Thermal Conductivity")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["150 [W m^-1 C^-1]"]])
+material2 = engineeringData1.GetMaterial(Name="USG")
+matlProp2 = material2.GetProperty(Name="Thermal Conductivity")
+matlProp2.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["150 [W m^-1 C^-1]"]])
+material3 = engineeringData1.GetMaterial(Name="ULK")
+matlProp3 = material3.GetProperty(Name="Thermal Conductivity")
+matlProp3.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["150 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+material4 = engineeringData1.GetMaterial(Name="Core Lower CTE")
+matlProp4 = material4.GetProperty(Name="Thermal Conductivity")
+matlProp4.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.625 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+material5 = engineeringData1.GetMaterial(Name="Top/Botom Buildup")
+matlProp5 = material5.GetProperty(Name="Thermal Conductivity")
+matlProp5.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Variables=["Thermal Conductivity Z direction"],
+    Values=[["0.83 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+system2 = GetSystem(Name="SYS")
+modelComponent1 = system2.GetComponent(Name="Model")
+modelComponent1.Update(AllDependencies=True)
+setupComponent1 = system2.GetComponent(Name="Setup")
+setupComponent1.Update(AllDependencies=True)
+Save(Overwrite=True)
+model1 = system2.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+modelComponent2 = system1.GetComponent(Name="Model")
+modelComponent2.Update(AllDependencies=True)
+setupComponent2 = system1.GetComponent(Name="Setup")
+setupComponent2.Update(AllDependencies=True)
+setupComponent2.Update(AllDependencies=True)
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.Edit()
+model2 = system1.GetContainer(ComponentName="Model")
+model2.Exit()
+setup1.Edit()
+model2.Exit()
+Save(Overwrite=True)
+model2.Edit()
+model2.Exit()
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)

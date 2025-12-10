@@ -1,0 +1,115 @@
+# encoding: utf-8
+# 2022 R1
+SetScriptVersion(Version="22.1.217")
+system1 = GetSystem(Name="SYS 1")
+setup1 = system1.GetContainer(ComponentName="Setup")
+setup1.Edit()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Exit()
+template1 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system2 = template1.CreateSystem(
+    Position="Below",
+    RelativeTo=system1)
+system1.Delete()
+geometryComponent1 = system2.GetComponent(Name="Geometry")
+system3 = GetSystem(Name="Geom")
+geometryComponent2 = system3.GetComponent(Name="Geometry")
+geometryComponent1.ReplaceWithShare(
+    TargetSystem=system2,
+    ComponentToShare=geometryComponent2,
+    SourceSystem=system3)
+system4 = GetSystem(Name="SYS")
+setupComponent1 = system4.GetComponent(Name="Setup")
+setupComponent2 = system2.GetComponent(Name="Setup")
+setupComponent1.TransferData(TargetComponent=setupComponent2)
+modelComponent1 = system2.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model2 = system2.GetContainer(ComponentName="Model")
+model2.Edit()
+Save(Overwrite=True)
+model2.Exit()
+setup2 = system2.GetContainer(ComponentName="Setup")
+setup2.Edit()
+model2.Exit()
+setup3 = system4.GetContainer(ComponentName="Setup")
+externalLoadData1 = setup3.GetExternalLoadData()
+externalLoadFileData1 = externalLoadData1.GetExternalLoadFileData(Name="ExternalLoadFileData")
+externalLoadFileDataProperty1 = externalLoadFileData1.GetDataProperty()
+externalLoadColumnData1 = externalLoadFileDataProperty1.GetColumnData(Name="ExternalLoadColumnData 3")
+externalLoadColumnData1.Unit = "C"
+externalLoadFileData1.SetStartImportAtLine(
+    FileDataProperty=externalLoadFileDataProperty1,
+    LineNumber=1)
+externalLoadFileData1.SetStartImportAtLine(
+    FileDataProperty=externalLoadFileDataProperty1,
+    LineNumber=2)
+externalLoadFileData1.SetStartImportAtLine(
+    FileDataProperty=externalLoadFileDataProperty1,
+    LineNumber=1)
+externalLoadFileData2 = setup3.AddDataFile(FilePath="C:/Sanmina/Flotherm igs file from ciena/zeroed-data.csv")
+externalLoadFileDataProperty2 = externalLoadFileData2.GetDataProperty()
+externalLoadColumnData2 = externalLoadFileDataProperty2.GetColumnData(Name="ExternalLoadColumnData 4")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData2,
+    DataType="X Coordinate")
+externalLoadColumnData3 = externalLoadFileDataProperty2.GetColumnData(Name="ExternalLoadColumnData 5")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData3,
+    DataType="Y Coordinate")
+externalLoadColumnData4 = externalLoadFileDataProperty2.GetColumnData(Name="ExternalLoadColumnData 6")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData4,
+    DataType="Z Coordinate")
+externalLoadFileData2.SetAsMaster(Master=True)
+Save(Overwrite=True)
+model2.Edit()
+setup3.RereadDataFiles()
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData2,
+    DataType="X Coordinate")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData3,
+    DataType="X Coordinate")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData4,
+    DataType="Z Coordinate")
+externalLoadColumnData5 = externalLoadFileDataProperty2.GetColumnData(Name="ExternalLoadColumnData 7")
+externalLoadFileDataProperty2.SetColumnDataType(
+    ColumnData=externalLoadColumnData5,
+    DataType="Temperature")
+externalLoadColumnData5.Unit = "K"
+Save(Overwrite=True)
+model2.Edit()
+model2.Exit()
+setupComponent1.Update(AllDependencies=True)
+modelComponent1.Refresh()
+setupComponent2.Refresh()
+setup2.Edit()
+Save(Overwrite=True)
+model2.Exit()
+externalLoadFileData1.SetAsMaster(Master=True)
+externalLoadFileData2.SetAsMaster(Master=True)
+externalLoadFileData1.SetAsMaster(Master=True)
+externalLoadFileData2.SetAsMaster(Master=True)
+externalLoadFileData1.SetAsMaster(Master=True)
+Save(Overwrite=True)
+setupComponent1.Update(AllDependencies=True)
+modelComponent1.Refresh()
+setupComponent2.Refresh()
+setup2.Edit()
+Save(Overwrite=True)
+model2.Exit()
+setup2.Edit()
+model2.Exit()
+setup2.Edit()
+setup3.RereadDataFiles()
+setupComponent1.Update(AllDependencies=True)
+Save(Overwrite=True)
+geometry1 = system3.GetContainer(ComponentName="Geometry")
+geometry1.Edit(IsSpaceClaimGeometry=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)

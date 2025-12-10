@@ -1,0 +1,54 @@
+# ==========================
+# 基础文本文件设置
+# ==========================
+# 保证跨平台换行符自动转换
+* text=auto
+
+# 强制 Markdown、代码、配置文件作为文本处理
+*.md   text
+*.txt  text
+*.py   text
+*.m    text
+*.cpp  text
+*.c    text
+*.h    text
+*.json text
+*.yml  text
+*.yaml text
+*.gitignore text
+
+# ==========================
+# 二进制文件（不做换行转换）
+# ==========================
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.bmp  binary
+*.zip  binary
+*.7z   binary
+*.rar  binary
+*.exe  binary
+
+# ANSYS、CAD、仿真等文件
+*.db   binary
+*.rdb  binary
+*.wbpz binary
+*.agdb binary
+*.aedt binary
+*.ans  binary
+
+# Excel 表格
+*.xlsx binary
+*.xls  binary
+*.csv  text   # CSV 仍然是文本文件
+
+# ==========================
+# 可选：使用 Git LFS（如果文件 >50MB）
+# ==========================
+# 若启用 LFS，请取消注释以下几行
+# *.pdf filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.wbpz filter=lfs diff=lfs merge=lfs -text
+# *.agdb filter=lfs diff=lfs merge=lfs -text

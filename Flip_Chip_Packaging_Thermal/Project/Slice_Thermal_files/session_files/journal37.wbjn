@@ -1,0 +1,208 @@
+# encoding: utf-8
+# 2024 R1
+SetScriptVersion(Version="24.1.144")
+system1 = GetSystem(Name="SYS")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+system2 = GetSystem(Name="Geom")
+geometry1 = system2.GetContainer(ComponentName="Geometry")
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+system3 = GetSystem(Name="ENGD 1")
+engineeringData1 = system3.GetContainer(ComponentName="Engineering Data")
+material1 = engineeringData1.GetMaterial(Name="TIM paste")
+matlProp1 = material1.GetProperty(Name="Thermal Conductivity")
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 K^-1]"]])
+model1.Exit()
+model1.Edit()
+model1.Exit()
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 C^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 C^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 K^-1]"]])
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.1 [W m^-1 K^-1]"]])
+material1.DisplayName = "TIM paste 1"
+matl1 = engineeringData1.CreateMaterial(Name="ULK")
+matl1 = engineeringData1.CreateMaterial(Name="TIM paste 1")
+material1.DisplayName = "TIM paste 2"
+matl1 = engineeringData1.CreateMaterial(Name="TIM paste 1")
+matl1.Delete()
+matl2 = engineeringData1.CreateMaterial(Name="TIM paste 1")
+matl3 = engineeringData1.CreateMaterial(Name="TIM paste 3")
+matl2.DisplayName = "TIM paste 2"
+favorites1 = EngData.LoadFavoriteItems()
+matl2.DisplayName = "TIM paste 2"
+material1.DisplayName = "TIM paste"
+matl2.DisplayName = "TIM paste 2"
+material1.DisplayName = "TIM paste 1"
+library1 = EngData.OpenLibrary(
+    Name="EngineeringData2",
+    Source=ANSYS::Disk::C:\Users\Kanesh\Desktop\5138\project\Slice_Thermal_files\import_files\EngineeringData2.xml)
+matl2.DisplayName = "TIM paste 1"
+material1.DisplayName = "TIM paste"
+matl2.DisplayName = "TIM paste 1"
+EngData.EnableFilter(Enable=False)
+matl2.Delete()
+matl3.Delete()
+engineeringData1.Import(
+    Source="C:/Users/Kanesh/Desktop/5138/project/Slice_Thermal_files/import_files/EngineeringData2.xml",
+    Company="ANSYS",
+    ProviderName="Disk")
+material1.DisplayName = "TIM paste 1"
+material2 = engineeringData1.GetMaterial(Name="TIM paste 2")
+matlProp2 = material2.GetProperty(Name="Thermal Conductivity")
+matlProp2.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp2.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 K^-1]"]])
+matlProp2.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.3 [W m^-1 K^-1]"]])
+material3 = engineeringData1.GetMaterial(Name="TIM paste 3")
+matlProp3 = material3.GetProperty(Name="Thermal Conductivity")
+matlProp3.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp3.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 K^-1]"]])
+matlProp3.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.5 [W m^-1 K^-1]"]])
+material2.SetColor(
+    Red=142,
+    Green=204,
+    Blue=158)
+material2.SetColor(
+    Red=67,
+    Green=204,
+    Blue=99)
+material2.SetColor(
+    Red=204,
+    Green=115,
+    Blue=83)
+material3.SetColor(
+    Red=204,
+    Green=71,
+    Blue=82)
+material2.SetColor(
+    Red=104,
+    Green=204,
+    Blue=189)
+material3.SetColor(
+    Red=97,
+    Green=204,
+    Blue=182)
+material3.SetColor(
+    Red=110,
+    Green=204,
+    Blue=182)
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+geometryComponent1 = system2.GetComponent(Name="Geometry")
+geometryComponent1.Update(AllDependencies=True)
+model1.Edit()
+model1.Exit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 C^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.1 [W m^-1 C^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.1 [W m^-1 K^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="cal cm^-1 s^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.00023900573613766727 [cal cm^-1 s^-1 K^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.099999999999999992 [W m^-1 K^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 C^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.099999999999999992 [W m^-1 C^-1]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="BTU/(ft^2 hr (F/ft))")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.057778704528652455 [BTU/(ft^2 hr (F/ft))]"]])
+matlProp1.SetVariableProperty(
+    VariableName="Thermal Conductivity",
+    Property="Unit",
+    Value="W m^-1 K^-1")
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.1 [W m^-1 K^-1]"]])
+matl4 = engineeringData1.CreateMaterial(Name="Aluminum")
+matl4.Delete()
+material4 = engineeringData1.GetMaterial(Name="Copper")
+matl5 = material4.Duplicate(TargetContainer=engineeringData1)
+matl5.DisplayName = "Aluminum"
+matlProp4 = matl5.GetProperty(Name="Thermal Conductivity")
+matlProp4.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["237 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+modelComponent1.Update(AllDependencies=True)
+model1.Edit()
+model1.Exit()
+setupComponent1 = system1.GetComponent(Name="Setup")
+setupComponent1.Update(AllDependencies=True)
+model1.Edit()
+model1.Exit()
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+matl6 = material1.Duplicate(TargetContainer=engineeringData1)
+matl6.DisplayName = "TIM paste 1 "
+material1.DisplayName = "TIM paste"
+matl6.DisplayName = "TIM paste 1"
+matlProp1.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["3.6 [W m^-1 K^-1]"]])
+Save(Overwrite=True)

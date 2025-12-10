@@ -1,0 +1,32 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# MATLAB
+*.asv
+*.m~ 
+
+# VSCode
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+
+# ANSYS temp files
+*._lock
+*.log
+*.err
+*.out
+*.cff
+*.dsd
+*.rst
+*.lock
+
+# Windows system folders
+desktop.ini

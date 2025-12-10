@@ -1,0 +1,93 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+system1 = GetSystem(Name="ENGD")
+engineeringData1 = system1.GetContainer(ComponentName="Engineering Data")
+material1 = engineeringData1.GetMaterial(Name="SnCu solder Viscoplastic")
+matlProp1 = material1.GetProperty(Name="Thermal Conductivity")
+matlProp1.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["66 [W m^-1 C^-1]"]])
+material1.Description = "K from "
+material1.Description = "https://invacu.com/solder-alloys"
+material2 = engineeringData1.GetMaterial(Name="Top/Botom Buildup")
+matlProp2 = material2.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Orthotropic",
+    Qualifiers={"Definition": "", "Behavior": "Orthotropic"})
+matlProp2.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Index=-1,
+    Variables=["Thermal Conductivity X direction"],
+    Values=[["0.83 [W m^-1 C^-1]"]])
+matlProp2.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Variables=["Thermal Conductivity Y direction"],
+    Values=[["0.83 [W m^-1 C^-1]"]])
+matlProp2.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Variables=["Thermal Conductivity X direction"],
+    Values=[["117.4 [W m^-1 C^-1]"]])
+matlProp2.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Variables=["Thermal Conductivity Y direction"],
+    Values=[["117.4 [W m^-1 C^-1]"]])
+matlProp2.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Orthotropic"},
+    Variables=["Thermal Conductivity Z direction"],
+    Values=[["0.83 [W m^-1 C^-1]"]])
+EngData.EnableFilter(Enable=False)
+favorites1 = EngData.LoadFavoriteItems()
+EngData.EnableFilter()
+EngData.EnableFilter(Enable=False)
+material3 = engineeringData1.GetMaterial(Name="Core E705GLH")
+matlProp3 = material3.GetProperty(Name="Thermal Conductivity")
+matlProp3.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["7.88860905221012E-31 [W m^-1 C^-1]"]])
+matlProp4 = material3.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Orthotropic",
+    Qualifiers={"Definition": "", "Behavior": "Orthotropic"})
+matlProp4.Delete(Behavior="Orthotropic")
+matlProp4.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["0.625 [W m^-1 C^-1]"]])
+matlProp4.SetData(
+    SheetName="Thermal Conductivity",
+    SheetQualifiers={"Definition": "", "Behavior": "Isotropic"},
+    Variables=["Temperature"],
+    Values=[["25 [C]"]])
+materialPropertyData1 = matlProp4.GetPropertyData(
+    Name="Thermal Conductivity",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+materialPropertyData1.SetSuppression(Suppressed=False)
+material4 = engineeringData1.GetMaterial(Name="U8410-302F")
+matlProp5 = material4.GetProperty(Name="Thermal Conductivity")
+matlProp5.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["50 [W m^-1 C^-1]"]])
+material5 = engineeringData1.GetMaterial(Name="ULK")
+matlProp6 = material5.GetProperty(Name="Thermal Conductivity")
+matlProp6.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["50 [W m^-1 C^-1]"]])
+material6 = engineeringData1.GetMaterial(Name="USG")
+matlProp7 = material6.GetProperty(Name="Thermal Conductivity")
+matlProp7.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["50 [W m^-1 C^-1]"]])
+matlProp5.SetData(
+    Variables=["Thermal Conductivity"],
+    Values=[["7.88860905221012E-31 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+Save(Overwrite=True)

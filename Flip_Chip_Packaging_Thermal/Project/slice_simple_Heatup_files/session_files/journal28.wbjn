@@ -1,0 +1,964 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+fileReference1 = GetFileReference(Name="F21")
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference1,
+    IsDeletable=True)
+fileReference1.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+fileReference2 = GetFileReference(Name="F22")
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference2,
+    IsDeletable=True)
+fileReference2.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+fileReference3 = GetFileReference(Name="F24")
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference3,
+    IsDeletable=True)
+fileReference3.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+fileReference4 = GetFileReference(Name="F12")
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference4,
+    IsDeletable=True)
+fileReference4.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+fileReference5 = GetFileReference(Name="F246")
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference5,
+    IsDeletable=True)
+fileReference5.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+fileReference6 = GetFileReference(Name="F499")
+SetFileDeletable(
+    File=fileReference6,
+    IsDeletable=True)
+fileReference6.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+SetFileDeletable(
+    File=fileReference6,
+    IsDeletable=True)
+fileReference6.Unregister(
+    DeleteFileIfNonShared="False",
+    BackUp=False)
+Save(Overwrite=True)

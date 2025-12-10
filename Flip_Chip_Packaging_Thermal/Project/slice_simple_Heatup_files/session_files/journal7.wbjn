@@ -1,0 +1,185 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+system1 = GetSystem(Name="ENGD")
+engineeringData1 = system1.GetContainer(ComponentName="Engineering Data")
+material1 = engineeringData1.GetMaterial(Name="SAC305_VISCO")
+matlProp1 = material1.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp1.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["50 [W m^-1 C^-1]"]])
+material2 = engineeringData1.GetMaterial(Name="SAC305")
+material2.Delete()
+material3 = engineeringData1.GetMaterial(Name="BGA")
+material3.Delete()
+material4 = engineeringData1.GetMaterial(Name="Copper")
+matlProp2 = material4.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp2.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["390 [W m^-1 C^-1]"]])
+material5 = engineeringData1.GetMaterial(Name="Copper 2")
+material5.Delete()
+Save(Overwrite=True)
+material6 = engineeringData1.GetMaterial(Name="Core")
+matlProp3 = material6.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material7 = engineeringData1.GetMaterial(Name="Silicon")
+matlProp4 = material7.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material8 = engineeringData1.GetMaterial(Name="Silicon 2")
+material8.Delete()
+matlProp4.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["50 [W m^-1 C^-1]"]])
+material9 = engineeringData1.GetMaterial(Name="Solder Mask (SR7300G)")
+matlProp5 = material9.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp5.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["0.2 [W m^-1 C^-1]"]])
+material10 = engineeringData1.GetMaterial(Name="Soldermask")
+material10.Delete()
+material11 = engineeringData1.GetMaterial(Name="Top Buildup")
+material11.Delete()
+engineeringData1.Import(
+    Source="E:/Completed Projects/MR/IRIS-P Project/Flotherm igs file from ciena/Mechanical eng data2.xml",
+    Company="ANSYS",
+    ProviderName="Disk")
+material12 = engineeringData1.GetMaterial(Name="Bot Buildup 2")
+material12.DisplayName = "Top/Botom Buildup 2"
+material12.DisplayName = "Top/Botom Buildup"
+material13 = engineeringData1.GetMaterial(Name="Bot Buildup")
+material13.Delete()
+material14 = engineeringData1.GetMaterial(Name="Copper 2")
+material14.Delete()
+material15 = engineeringData1.GetMaterial(Name="Core 2")
+material15.DisplayName = "705G Core"
+material6.Delete()
+material15.DisplayName = "Core"
+material15.DisplayName = "Core "
+material15.DisplayName = "705G "
+material15.DisplayName = "Core 705G"
+material16 = engineeringData1.GetMaterial(Name="Structural Steel")
+material16.Delete()
+material17 = engineeringData1.GetMaterial(Name="Top Buildup")
+material17.Delete()
+material18 = engineeringData1.GetMaterial(Name="Silicon 2")
+material18.Delete()
+material19 = engineeringData1.GetMaterial(Name="Solder Mask (SR7300G) 2")
+material19.Delete()
+matlProp6 = material15.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material20 = engineeringData1.GetMaterial(Name="Core E705GLH")
+matlProp7 = material20.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material21 = engineeringData1.GetMaterial(Name="DOWSIL EA6700")
+matlProp8 = material21.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material22 = engineeringData1.GetMaterial(Name="Ahesive NEA123")
+matlProp9 = material22.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material23 = engineeringData1.GetMaterial(Name="Adhesive SE4450")
+matlProp10 = material23.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material24 = engineeringData1.GetMaterial(Name="Aluminum")
+material24.Delete()
+material22.DisplayName = "Adhesive NEA123"
+material21.DisplayName = "Adhesive NEA123"
+material21.DisplayName = "Adhesive EA6700"
+material25 = engineeringData1.GetMaterial(Name="SAC305_VISCO 2")
+material25.Delete()
+Save(Overwrite=True)
+material26 = engineeringData1.GetMaterial(Name="PCB single layer")
+matlProp11 = material26.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material27 = engineeringData1.GetMaterial(Name="PI")
+material27.Delete()
+material28 = engineeringData1.GetMaterial(Name="Passivation")
+material28.Delete()
+matlProp11.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["0.7 [W m^-1 C^-1]"]])
+material29 = engineeringData1.GetMaterial(Name="Substrate")
+material29.Delete()
+material30 = engineeringData1.GetMaterial(Name="U8410-302F")
+matlProp12 = material30.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material31 = engineeringData1.GetMaterial(Name="U8410-302SNS8AG")
+matlProp13 = material31.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material32 = engineeringData1.GetMaterial(Name="ULK")
+matlProp14 = material32.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material33 = engineeringData1.GetMaterial(Name="USG")
+matlProp15 = material33.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp16 = material12.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+material34 = engineeringData1.GetMaterial(Name="TIM")
+material34.Delete()
+material9.Delete()
+material7.DisplayName = "Silicon die"
+material35 = engineeringData1.GetMaterial(Name="SnCu")
+material35.DisplayName = "SnCu solder"
+material35.DisplayName = "SnCu solder Viscoplastic"
+material1.DisplayName = "SAC305 Viscoplastic"
+material36 = engineeringData1.GetMaterial(Name="CTE E excluded")
+material36.Delete()
+material37 = engineeringData1.GetMaterial(Name="Lid adhesive")
+material37.Delete()
+matlProp17 = material35.CreateProperty(
+    Name="Thermal Conductivity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+Save(Overwrite=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+matlProp6.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["0.725 [W m^-1 C^-1]"]])
+matlProp7.SetData(
+    Index=-1,
+    Variables=["Thermal Conductivity"],
+    Values=[["0.625 [W m^-1 C^-1]"]])
+Save(Overwrite=True)
+Save(Overwrite=True)

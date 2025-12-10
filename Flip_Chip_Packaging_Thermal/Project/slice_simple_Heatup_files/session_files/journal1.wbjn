@@ -1,0 +1,90 @@
+# encoding: utf-8
+# 2022 R1
+SetScriptVersion(Version="22.1.217")
+template1 = GetTemplate(TemplateName="External Data")
+system1 = template1.CreateSystem()
+setup1 = system1.GetContainer(ComponentName="Setup")
+externalLoadFileData1 = setup1.AddDataFile(FilePath="C:/Sanmina/Flotherm igs file from ciena/tempdata.csv")
+externalLoadData1 = setup1.GetExternalLoadData()
+externalLoadData1.DeleteFileData(FileData=externalLoadFileData1)
+externalLoadData1.DeleteFileData(FileData=externalLoadFileData1)
+externalLoadFileData2 = setup1.AddDataFile(FilePath="C:/Sanmina/Flotherm igs file from ciena/tempdata.csv")
+externalLoadFileDataProperty1 = externalLoadFileData2.GetDataProperty()
+externalLoadColumnData1 = externalLoadFileDataProperty1.GetColumnData(Name="ExternalLoadColumnData")
+externalLoadFileDataProperty1.SetColumnDataType(
+    ColumnData=externalLoadColumnData1,
+    DataType="X Coordinate")
+externalLoadColumnData2 = externalLoadFileDataProperty1.GetColumnData(Name="ExternalLoadColumnData 1")
+externalLoadFileDataProperty1.SetColumnDataType(
+    ColumnData=externalLoadColumnData2,
+    DataType="Y Coordinate")
+externalLoadColumnData3 = externalLoadFileDataProperty1.GetColumnData(Name="ExternalLoadColumnData 2")
+externalLoadFileDataProperty1.SetColumnDataType(
+    ColumnData=externalLoadColumnData3,
+    DataType="Z Coordinate")
+externalLoadColumnData4 = externalLoadFileDataProperty1.GetColumnData(Name="ExternalLoadColumnData 3")
+externalLoadFileDataProperty1.SetColumnDataType(
+    ColumnData=externalLoadColumnData4,
+    DataType="Temperature")
+externalLoadColumnData4.Unit = "K"
+Save(Overwrite=True)
+setupComponent1 = system1.GetComponent(Name="Setup")
+setupComponent1.Update(AllDependencies=True)
+template2 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system2 = template2.CreateSystem(
+    Position="Right",
+    RelativeTo=system1)
+setupComponent2 = system2.GetComponent(Name="Setup")
+setupComponent1.TransferData(TargetComponent=setupComponent2)
+geometry1 = system2.GetContainer(ComponentName="Geometry")
+geometry1.Edit(IsSpaceClaimGeometry=True)
+geometry1.Exit()
+geometry1.SetFile(FilePath="C:/Sanmina/Flotherm igs file from ciena/IRIS n HDBU.igs")
+modelComponent1 = system2.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1 = system2.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+system2.Delete()
+template3 = GetTemplate(TemplateName="Geometry")
+system3 = template3.CreateSystem(
+    Position="Right",
+    RelativeTo=system1)
+system3.Delete()
+system4 = template3.CreateSystem(
+    Position="Below",
+    RelativeTo=system1)
+geometry2 = system4.GetContainer(ComponentName="Geometry")
+geometry2.SetFile(FilePath="C:/Sanmina/Flotherm igs file from ciena/IRIS n HDBU.igs")
+Save(Overwrite=True)
+template4 = GetTemplate(
+    TemplateName="Steady-State Thermal",
+    Solver="ANSYS")
+system5 = template4.CreateSystem(
+    Position="Right",
+    RelativeTo=system4)
+geometryComponent1 = system5.GetComponent(Name="Geometry")
+geometryComponent2 = system4.GetComponent(Name="Geometry")
+geometryComponent1.ReplaceWithShare(
+    TargetSystem=system5,
+    ComponentToShare=geometryComponent2,
+    SourceSystem=system4)
+modelComponent2 = system5.GetComponent(Name="Model")
+setupComponent1.TransferData(TargetComponent=modelComponent2)
+modelComponent2.Refresh()
+modelComponent2.Refresh()
+modelComponent2.Refresh()
+setupComponent1.DeleteTransfer(TargetComponent=modelComponent2)
+setupComponent3 = system5.GetComponent(Name="Setup")
+setupComponent1.TransferData(TargetComponent=setupComponent3)
+modelComponent2.Refresh()
+model2 = system5.GetContainer(ComponentName="Model")
+model2.Edit()
+Save(Overwrite=True)
+model2.Exit()
+externalLoadFileData2.SetStartImportAtLine(
+    FileDataProperty=externalLoadFileDataProperty1,
+    LineNumber=2)
+Save(Overwrite=True)

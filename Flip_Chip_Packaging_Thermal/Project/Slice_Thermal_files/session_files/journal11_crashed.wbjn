@@ -1,0 +1,31 @@
+# encoding: utf-8
+# 2023 R1
+SetScriptVersion(Version="23.1.153")
+system1 = GetSystem(Name="SYS 1")
+system1.Copy(KeepConnections=True)
+system2 = GetSystem(Name="SYS 3")
+system2.Delete()
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.Exit()
+Save(Overwrite=True)
+fileType1 = GetFileType(Name="projectArchive")
+ImportFile(
+    FilePath="E:/Completed Projects/MR/IRIS-P Project/Flotherm igs file from ciena/IRIS POWER DIS.wbpz",
+    FileType=fileType1)
+Extensions.UnloadExtension(
+    Id="5f463412-bd3e-484b-87e7-cbc0a665e474",
+    Version="2023.1",
+    Format="Binary")
+Extensions.UnloadExtension(
+    Id="20180725-3f81-49eb-9f31-41364844c769",
+    Version="2023.1",
+    Format="Binary")
+Extensions.UnloadExtension(
+    Id="f3e3da52-fb02-4910-8cc9-980efd047bc6",
+    Version="2023.1",
+    Format="Binary")
+Extensions.UnloadExtension(
+    Id="f0fd899f-9d88-4f46-8cf1-36bf5c218d65",
+    Version="2.0",
+    Format="Binary")
